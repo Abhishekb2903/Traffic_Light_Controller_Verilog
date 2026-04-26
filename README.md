@@ -1,18 +1,25 @@
-# Traffic Light Controller using Verilog HDL
+# Traffic Light Controller using Verilog HDL (FSM Design)
 
 ## Overview
-Designed a traffic light controller using Finite State Machine (FSM) logic in Verilog HDL and verified functionality using behavioral simulation in Xilinx Vivado.
+Designed a Traffic Light Controller using Finite State Machine (FSM) logic in Verilog HDL and verified functionality using behavioral simulation in Xilinx Vivado.
+
+## FSM States
+RED → GREEN → YELLOW → RED
 
 ## Features
-Implements sequential traffic signal switching:
-RED → GREEN → YELLOW → RED
+Clock-driven sequential logic
+Reset initialization support
+Moore-type FSM implementation
+Behavioral simulation waveform verification
 
 ## Tools Used
 Verilog HDL
 Xilinx Vivado Simulator
 
 ## Applications
-Used in FPGA-based traffic control systems and digital sequential controller design.
+FPGA-based traffic signal systems
+Sequential digital controller design
+Embedded control logic implementation
 
 ## Author
 Abhishek B
